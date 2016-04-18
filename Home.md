@@ -4,6 +4,7 @@ This project is about making a RecipeBook, which can be used from a server on a 
 
 **All the documentation can be found below:**
 
+| Documentation | Other notes |
 |:----:|:----:|
 | [Planning](about-the-project) |  |
 
