@@ -13,4 +13,6 @@ Reseptikirja käyttää Tietokannat-kurssilla tehtyä tietokantaa, joka sisält�
 ### 2.1 Tietokanta
 Tässä kohdassa kerrotaan hieman käyttämästämme tietokannasta.
 
+Seuraavassa kuvassa näytetään 
+
 ### 2.2 Ohjelma
