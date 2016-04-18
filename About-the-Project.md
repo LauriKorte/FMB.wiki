@@ -13,5 +13,6 @@ Reseptikirja käyttää Tietokannat-kurssilla tehtyä tietokantaa, joka sisält�
 ### 2.1 Tietokanta
 Seuraavassa kuvassa näytetään tekemämme tietokannan luokkamalli:
 ![](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/tietokanta-luokkamalli.PNG)
+*Kuvaan kannattaa zoomata, se on vähän pieni muutoin.*
 
 ### 2.2 Ohjelma
