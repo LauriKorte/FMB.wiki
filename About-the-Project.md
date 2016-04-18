@@ -4,5 +4,5 @@
 
 Tämä dokumentaatio sisältää tietoa ohjelmasta sekä suunnitelman kaikkine UML-diagrammeineen.
 
-### asd
-#### asd
+## 1 Harjoitustyön kuvaus
+Taroituksena oli tehdä eräänlainen reseptikirja, jonne käyttäjä voisi tallentaa omia reseptejä, poistaa niitä sekä antaa arvosteluita niistä.
