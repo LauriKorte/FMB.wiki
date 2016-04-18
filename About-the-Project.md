@@ -19,5 +19,7 @@ Seuraavassa kuvassa näytetään tekemämme tietokannan luokkamalli:
 Alla olevasta kuvasta nähdään suunniteltu ohjelman ulkonäkö.
 ![Mockup](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/recipemock.PNG)
 
+***
+
 Seuraava kuva on Use Case-diagrammi PHP-sovelluksestamme:
 ![](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/php-usecase.PNG)
