@@ -11,8 +11,7 @@ Reseptikirja käyttää Tietokannat-kurssilla tehtyä tietokantaa, joka sisält�
 
 ## 2 Suunnittelu
 ### 2.1 Tietokanta
-Tässä kohdassa kerrotaan hieman käyttämästämme tietokannasta.
-
-Seuraavassa kuvassa näytetään 
+Seuraavassa kuvassa näytetään tekemämme tietokannan luokkamalli:
+![]()
 
 ### 2.2 Ohjelma
