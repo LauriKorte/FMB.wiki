@@ -12,6 +12,6 @@ Reseptikirja k채ytt채채 Tietokannat-kurssilla tehty채 tietokantaa, joka sis채lt�
 ## 2 Suunnittelu
 ### 2.1 Tietokanta
 Seuraavassa kuvassa n채ytet채채n tekem채mme tietokannan luokkamalli:
-![]()
+![](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/tietokanta-luokkamalli.PNG)
 
 ### 2.2 Ohjelma
