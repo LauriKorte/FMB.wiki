@@ -1,9 +1,6 @@
 *This page shall be in Finnish, for that is the preferred language of the related courses.*
 
 # Harjoitustyön dokumentaatio
-
-Tämä dokumentaatio sisältää tietoa ohjelmasta sekä suunnitelman kaikkine UML-diagrammeineen.
-
 ## 1 Harjoitustyön kuvaus
 Taroituksena oli tehdä eräänlainen reseptikirja, jonne käyttäjä voisi tallentaa omia reseptejä, muokata ja poistaa niitä sekä antaa arvosteluita niistä. Tällä hetkellä reseptikirja on käytettävissä vain yhdellä käyttäjällä, koska rekisteröitymistä ei ole otettu käyttöön.
 
@@ -15,7 +12,7 @@ Reseptikirja käyttää Tietokannat-kurssilla tehtyä tietokantaa, joka sisält�
 ### 2.1 Tietokanta
 Tietokannan suunnittelu alkoi jo hyvissä ajoin Tietokannat-kurssin tunneilla. Tietokanta oli 'valmiina' suhteellisen nopealla tahdilla, joskin siihen jouduttiin tekemään joitain muutoksia työn edetessä.
 
-Tietokanta sisältää yhteensä 14 taulua
+Tietokanta sisältää yhteensä 13 taulua
 
 ![Käsitemalli](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/kasite.png)
 
