@@ -22,6 +22,7 @@ Seuraavissa kuvissa on kuvattu tietokannan rakennetta ER-mallin, käsitemallin j
 ***
 ![Luokkadiagrammi](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/classdiagram.PNG)
 ***
+
 ### 2.2 Ohjelma
 Tässä kohdassa on kuvattu ohjelmaa sanoin sekä kuvin. Kaikki ohjelman suunnitteluun tarvittava materiaali löytyy tämän kohdan alta. Tietokanta on esitelty erikseen edellisessä kohdassa.
 
@@ -31,12 +32,10 @@ Kirjautumaton käyttäjä voi selata ohjelmaan lisättyjä reseptejä sekä näi
 
 Seuraavassa mockup-kuvassa näytetään ohjelman suunniteltua ulkomuotoa, joka tosin muuttui melkoisesti itse toteutuksen aikana.
 ![Mockup](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/recipemock.PNG)
-
 ***
-
+![Ohjelman käsitemalli](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/class_ohmelo.PNG)
+***
 ![Seqvenssi](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/sequessi.png)
-
 ***
-
 Seuraava kuva on Use Case-diagrammi PHP-sovelluksestamme:
 ![](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/php-usecase.PNG)
