@@ -9,7 +9,7 @@ Taroituksena oli tehdä eräänlainen reseptikirja, jonne käyttäjä voisi tall
 
 Reseptikirja käyttää Tietokannat-kurssilla tehtyä tietokantaa, joka sisältää valmiiksi jo useita mahdollisia raaka-aineita, joita käyttäjä voi käyttää resepteissään. Uusien ainesosien lisäämistä ei ole toteutettu; käyttäjä voi tässä vaiheessa lisätä tarvittavia raaka-aineita reseptin kuvaukseen.
 
-***Seuraavien kohtien kuvia kannattaa rohkeasti 'zoomata',jotta niistä voisi jotain jopa nähdä***
+***Seuraavien kohtien kuvia kannattaa rohkeasti 'zoomata',jotta niistä voisi jotain jopa nähdä.***
 
 ## 2 Suunnittelu
 ### 2.1 Tietokanta
