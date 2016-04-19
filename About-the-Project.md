@@ -1,5 +1,7 @@
 *This page shall be in Finnish, for that is the preferred language of the related courses.*
 
+Harjoitustyön linkki: [FoodManufacturingBook](http://student.labranet.jamk.fi/~H9115/fmb/FMB/)
+
 # Harjoitustyön dokumentaatio
 ## 1 Harjoitustyön kuvaus
 Taroituksena oli tehdä eräänlainen reseptikirja, jonne käyttäjä voisi tallentaa omia reseptejä, muokata ja poistaa niitä sekä antaa arvosteluita niistä. Tällä hetkellä reseptikirja on käytettävissä vain yhdellä käyttäjällä, koska rekisteröitymistä ei ole otettu käyttöön.
