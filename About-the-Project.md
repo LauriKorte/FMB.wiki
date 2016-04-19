@@ -21,5 +21,9 @@ Alla olevasta kuvasta nähdään suunniteltu ohjelman ulkonäkö.
 
 ***
 
+![Seqvenssi](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/sequessi.png)
+
+***
+
 Seuraava kuva on Use Case-diagrammi PHP-sovelluksestamme:
 ![](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/php-usecase.PNG)
