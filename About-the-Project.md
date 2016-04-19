@@ -1,6 +1,6 @@
 *This page shall be in Finnish, for that is the preferred language of the related courses.*
 
-Harjoitustyön linkki: [FoodManufacturingBook](http://student.labranet.jamk.fi/~H9115/fmb/FMB/)
+**Harjoitustyön linkki: [FoodManufacturingBook](http://student.labranet.jamk.fi/~H9115/fmb/FMB/)**
 
 # Harjoitustyön dokumentaatio
 ## 1 Harjoitustyön kuvaus
