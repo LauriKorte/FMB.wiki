@@ -47,3 +47,18 @@ Viimeiseksi näytetään ohjelman UseCase-diagrammi, josta voidaan helposti näh
 
 ![](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/php-usecase.PNG)
 ***
+
+## 3 Työnjako, vastuut ja tunnit
+Ohjelman työstö alkoi tietokannan rakentamisella Tietokannat-kurssilla. Tämän jälkeen siirryimme miettimään harjoitustyön aihetta Palvelinohjelmoinnin- ja Ohjelmistosuunnittelun kursseille. Päädyimme rakentamaan reseptikirjan, jonka myös toteutimme.
+
+Työnjako oli suuntaa-antava, oikeastaan sellaista ei varsinaisesti edes ollut. Jokainen ryhmäläinen teki jotain sellaista, mistä voisi olla jotain hyötyä ohjelman toteuttamiseksi. Ohjelma saatiin koottua osista yhdeksi kokonaisuudeksi.
+
+Vastuualueet jakautuivat seuraavasti: 
+
+* Miro
+  * Ohjelman UI integraatio
+* Lauri
+  * Database (MySQL & SQL)
+* Antti
+  * Database ja sen välinen yhteys ohjelmaan
+
