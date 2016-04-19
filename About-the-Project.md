@@ -16,7 +16,9 @@ Seuraavassa kuvassa näytetään tekemämme tietokannan luokkamalli:
 *Kuvaan kannattaa zoomata, se on vähän pieni muutoin.*
 
 ### 2.2 Ohjelma
-Alla olevasta kuvasta nähdään suunniteltu ohjelman ulkonäkö.
+Tässä kohdassa on kuvattu ohjelmaa sanoin sekä kuvin. Kaikki ohjelman suunnitteluun tarvittava materiaali löytyy tämän kohdan alta. Tietokanta on esitelty erikseen edellisessä kohdassa.
+
+Ohjelma sai idean tietokannan perusteella; halusimme käyttää tekemäämme tietokantaa jossain ohjelmassa 
 ![Mockup](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/recipemock.PNG)
 
 ***
