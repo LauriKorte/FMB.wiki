@@ -62,3 +62,4 @@ Vastuualueet jakautuivat seuraavasti:
 * Antti
   * Database ja sen välinen yhteys ohjelmaan
 
+Tunteja ohjelman (ja tietokannan) tekoon on laskettu kuluneeksi **~32 h** henkilöä kohti.
