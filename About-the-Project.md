@@ -16,9 +16,9 @@ Tietokanta sisältää yhteensä 14 taulua, joista ainoastaan yhtä (1) ei ole k
 
 Seuraavissa kuvissa on kuvattu tietokannan rakennetta ER-mallin, käsitemallin ja luokkadiagrammin avulla.
 ![Er-model](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/ER-modeli.png)
-
+***
 ![Käsitemalli](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/kasite.png)
-
+***
 ![Luokkadiagrammi](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/classdiagram.PNG)
 ***
 ### 2.2 Ohjelma
