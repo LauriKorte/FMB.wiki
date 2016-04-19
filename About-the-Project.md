@@ -12,7 +12,9 @@ Reseptikirja käyttää Tietokannat-kurssilla tehtyä tietokantaa, joka sisält�
 ### 2.1 Tietokanta
 Tietokannan suunnittelu alkoi jo hyvissä ajoin Tietokannat-kurssin tunneilla. Tietokanta oli 'valmiina' suhteellisen nopealla tahdilla, joskin siihen jouduttiin tekemään joitain muutoksia työn edetessä.
 
-Tietokanta sisältää yhteensä 13 taulua
+Tietokanta sisältää yhteensä 14 taulua
+
+![Er-model](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/ER-modeli.png)
 
 ![Käsitemalli](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/kasite.png)
 
