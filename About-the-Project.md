@@ -43,7 +43,6 @@ Seuraavaksi ohjelmasta näytetään sekvenssidiagrammi, josta pitäisi selvitä 
 ![Seqvenssi](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/sequessi.png)
 ***
 
-
-
+Viimeisi
 
 ![](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/php-usecase.PNG)
