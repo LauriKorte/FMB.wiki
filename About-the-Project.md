@@ -9,16 +9,20 @@ Taroituksena oli tehdä eräänlainen reseptikirja, jonne käyttäjä voisi tall
 
 Reseptikirja käyttää Tietokannat-kurssilla tehtyä tietokantaa, joka sisältää valmiiksi jo useita mahdollisia raaka-aineita, joita käyttäjä voi käyttää resepteissään. Uusien ainesosien lisäämistä ei ole toteutettu; käyttäjä voi tässä vaiheessa lisätä tarvittavia raaka-aineita reseptin kuvaukseen.
 
+***Seuraavien kohtien kuvia kannattaa rohkeasti 'zoomata',jotta niistä voisi jotain jopa nähdä***
+
 ## 2 Suunnittelu
 ### 2.1 Tietokanta
-Seuraavassa kuvassa näytetään tekemämme tietokannan luokkamalli:
 ![](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/tietokanta-luokkamalli.PNG)
-*Kuvaan kannattaa zoomata, se on vähän pieni muutoin.*
 
 ### 2.2 Ohjelma
 Tässä kohdassa on kuvattu ohjelmaa sanoin sekä kuvin. Kaikki ohjelman suunnitteluun tarvittava materiaali löytyy tämän kohdan alta. Tietokanta on esitelty erikseen edellisessä kohdassa.
 
-Ohjelma sai idean tietokannan perusteella; halusimme käyttää tekemäämme tietokantaa jossain ohjelmassa 
+Ohjelmaa alettiin kehittää tietokannan perusteella; halusimme käyttää tekemäämme tietokantaa jossain ohjelmassa jollain tavoin hyödyllisesti, joten päädyimme reseptikirjaan.
+
+Kirjautumaton käyttäjä voi selata ohjelmaan lisättyjä reseptejä sekä näistä tehtyjä arvosteluita, mutta ainoastaan kirjautunut käyttäjä voi lisätä, muokata ja poistaa reseptejä sekä antaa resepteistä arvosteluita.
+
+Seuraavassa mockup-kuvassa näytetään ohjelman suunniteltua ulkomuotoa, joka tosin muuttui melkoisesti itse toteutuksen aikana.
 ![Mockup](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/recipemock.PNG)
 
 ***
