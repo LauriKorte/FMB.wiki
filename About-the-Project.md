@@ -31,8 +31,10 @@ Ohjelmaa alettiin kehittää tietokannan perusteella; halusimme käyttää tekem
 Kirjautumaton käyttäjä voi selata ohjelmaan lisättyjä reseptejä sekä näistä tehtyjä arvosteluita, mutta ainoastaan kirjautunut käyttäjä voi lisätä, muokata ja poistaa reseptejä sekä antaa resepteistä arvosteluita.
 
 Seuraavassa mockup-kuvassa näytetään ohjelman suunniteltua ulkomuotoa, joka tosin muuttui melkoisesti itse toteutuksen aikana.
+
 ![Mockup](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/recipemock.PNG)
 ***
+
 ![Ohjelman käsitemalli](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/class_ohmelo.PNG)
 ***
 ![Seqvenssi](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/sequessi.png)
