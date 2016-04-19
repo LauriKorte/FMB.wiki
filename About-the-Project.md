@@ -13,8 +13,14 @@ Reseptikirja käyttää Tietokannat-kurssilla tehtyä tietokantaa, joka sisält�
 
 ## 2 Suunnittelu
 ### 2.1 Tietokanta
-![Luokkadiagrammi](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/tietokanta-luokkamalli.PNG)
+Tietokannan suunnittelu alkoi jo hyvissä ajoin Tietokannat-kurssin tunneilla. Tietokanta oli 'valmiina' suhteellisen nopealla tahdilla, joskin siihen jouduttiin tekemään joitain muutoksia työn edetessä.
+
+Tietokanta sisältää yhteensä 14 taulua
+
 ![Käsitemalli](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/kasite.png)
+
+![Luokkadiagrammi](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/tietokanta-luokkamalli.PNG)
+
 
 ### 2.2 Ohjelma
 Tässä kohdassa on kuvattu ohjelmaa sanoin sekä kuvin. Kaikki ohjelman suunnitteluun tarvittava materiaali löytyy tämän kohdan alta. Tietokanta on esitelty erikseen edellisessä kohdassa.
