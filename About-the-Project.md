@@ -34,10 +34,16 @@ Seuraavassa mockup-kuvassa näytetään ohjelman suunniteltua ulkomuotoa, joka t
 
 ![Mockup](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/recipemock.PNG)
 ***
+Ohjelmasta on jouduttu tekemään seuraavanlainen 'suppea' käsitemalli, jossa on kuvattu ohjelman tärkeimpiä ominaisuuksia ja toiminnallisuuksia. Käsitemalliin ei olisi ollut mahdollista lisätä kaikkea toiminnallisuutta, sillä sitä on tullut työn edetessä paljon enemmän; kaikki toiminnallisuus ei olisi voinut mahtua tähän käsitemalliin.
 
-![Ohjelman käsitemalli](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/class_ohmelo.PNG)
+![Suppea käsitemalli](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/class_ohmelo.PNG)
 ***
+Seuraavaksi ohjelmasta näytetään sekvenssidiagrammi, josta pitäisi selvitä ohjelman toiminta eri osien välillä. Tähänkin suunnitelmaan on tullut joitain muutoksia, mutta toiminta pääosin on pysynyt samana.
+
 ![Seqvenssi](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/sequessi.png)
 ***
-Seuraava kuva on Use Case-diagrammi PHP-sovelluksestamme:
+
+
+
+
 ![](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/php-usecase.PNG)
