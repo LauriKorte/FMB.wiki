@@ -15,6 +15,7 @@ Tietokannan suunnittelu alkoi jo hyvissä ajoin Tietokannat-kurssin tunneilla. T
 Tietokanta sisältää yhteensä 14 taulua, joista ainoastaan yhtä (1) ei ole käytetty ohjelmassamme, koska jätimme sitä tarvitsevan ominaisuuden toteuttamatta.
 
 Seuraavissa kuvissa on kuvattu tietokannan rakennetta ER-mallin, käsitemallin ja luokkadiagrammin avulla.
+
 ![Er-model](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/ER-modeli.png)
 ***
 ![Käsitemalli](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/kasite.png)
