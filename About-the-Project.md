@@ -49,7 +49,7 @@ Seuraavaksi ohjelmasta näytetään sekvenssidiagrammi, josta pitäisi selvitä 
 ![Seqvenssi](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/sequessi.png)
 ***
 
-Viimeiseksi näytetään ohjelman UseCase-diagrammi, josta voidaan helposti nähdä ohjelman ominaisuudet ja käyttötarkoitus.
+Viimeisessä kuvassa on eistetty ohjelman UseCase-diagrammi, josta voidaan nähdä yksinkertaistettu ohjelman toiminnallisuus.
 
 ![](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/php-usecase.PNG)
 ***
