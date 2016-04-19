@@ -40,6 +40,10 @@ Ohjelmasta on jouduttu tekemään seuraavanlainen 'suppea' käsitemalli, jossa o
 
 ![Suppea käsitemalli](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/class_ohmelo.PNG)
 ***
+Ohjelmasta tuotettiin myös luokkamalli, jossa on kuvattu ohjelman eri osien ominaisuuksia ja yhteyksiä toisiinsa.
+
+![]()
+***
 Seuraavaksi ohjelmasta näytetään sekvenssidiagrammi, josta pitäisi selvitä ohjelman toiminta eri osien välillä. Tähänkin suunnitelmaan on tullut joitain muutoksia, mutta toiminta pääosin on pysynyt samana.
 
 ![Seqvenssi](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/sequessi.png)
