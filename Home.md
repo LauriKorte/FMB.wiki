@@ -8,6 +8,6 @@ This project is about making a recipebook, which can be used from a server on a 
 
 | Documentation | Courses |
 |:----:|:----:|
-| [Planning](about-the-project) | IIM50300 & IIO11100 & |
+| [Planning](about-the-project) | IIM50300 & IIO11100 & TTZC0800 |
 
 **Creators:** *Lauri Korte, Antti Mäkelä & Miro Nousiainen*
