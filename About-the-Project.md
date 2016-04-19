@@ -42,7 +42,7 @@ Ohjelmasta on jouduttu tekemään seuraavanlainen 'suppea' käsitemalli, jossa o
 ***
 Ohjelmasta tuotettiin myös luokkamalli, jossa on kuvattu ohjelman eri osien ominaisuuksia ja yhteyksiä toisiinsa.
 
-![]()
+![Luokkamalli](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/luokkamalli_ohmelo.PNG)
 ***
 Seuraavaksi ohjelmasta näytetään sekvenssidiagrammi, josta pitäisi selvitä ohjelman toiminta eri osien välillä. Tähänkin suunnitelmaan on tullut joitain muutoksia, mutta toiminta pääosin on pysynyt samana.
 
