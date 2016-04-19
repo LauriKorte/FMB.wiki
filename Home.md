@@ -8,7 +8,7 @@ This project is about making a recipebook, which can be used on a browser and us
 
 | Documentation | Courses |
 |:----:|:----:|
-| [Planning](about-the-project) | IIM50300 & IIO11100 & TTZC0800 |
+| [Planning](about-the-project) | IIM50300, IIO11100 & TTZC0800 |
 
 ***
 
