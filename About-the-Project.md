@@ -19,7 +19,7 @@ Seuraavissa kuvissa on kuvattu tietokannan rakennetta ER-mallin, käsitemallin j
 
 ![Käsitemalli](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/kasite.png)
 
-![Luokkadiagrammi](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/tietokanta-luokkamalli.PNG)
+![Luokkadiagrammi](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/classdiagram.PNG)
 ***
 ### 2.2 Ohjelma
 Tässä kohdassa on kuvattu ohjelmaa sanoin sekä kuvin. Kaikki ohjelman suunnitteluun tarvittava materiaali löytyy tämän kohdan alta. Tietokanta on esitelty erikseen edellisessä kohdassa.
