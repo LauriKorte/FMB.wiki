@@ -16,12 +16,11 @@ Tämä on loppuraportti liittyen Palvelinohjelmointi IIM50300-kurssin harjoitust
 ## 2. Tehtävän kuvaus
 Kurssilla oli tarkoituksena 
 
-## 3.
-
+## 3. Käytännön toteutus
 Sivusto toimii suorittamalla joukon sisäisiä sisällön pyyntökutsuja. Näitä pyyntökutsuja käytetään myös sisällön tarjoamiseen käyttäjälle.
 Nämä toteutetaan SiteMaster luokan get() metodilla. Pyyntökutsun vastaus määritellään addGetMatch() functiolla, mikä ottaa sisään pyyntökutsua vastaavan
 regexin ja pyyntökutsun hoitavan delegaattifunktion. Tämä regex voi sisältää capture grouppeja parametrien määrittämiseksi esim.
-regex "%^/getreviewlist/([0-9]+):([0-9]+)$%" vastaa pyyntöä /getreviewlist/12:14. 
+regex `"%^/getreviewlist/([0-9]+):([0-9]+)$%"` vastaa pyyntöä /getreviewlist/12:14. 
 
 Tätä järjestelmää käytetään URL osoitteen korvaamisessa ja uudelleen ohjauksessa. .htaccess tiedostossa on määritetty mod_rewrite lisäosan käyttö niin,
 että saadaan käyttäjän pyytämä osoite aina ohjattua index.php:lle. Tämä pyydetty URL syötetään SiteMaster luokan get() metodille, joka palauttaa pyydetyn
