@@ -34,3 +34,5 @@ otsikot sun muut.
 haku. Myös päivitykset ja poistot hoidetaan sen kautta.
 
 **Authentication** luokka hoitaa kirjautumisen. Kyseiseltä luokalta voidaan kysyä, onko käyttäjä kirjautunut sisään.
+
+## 4. Ajan käyttö
