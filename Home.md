@@ -6,9 +6,12 @@ This project is about making a recipebook, which can be used on a browser and us
 ***
 **All the documentation can be found below:**
 
+The [Final Documentation](final-documentation) is the documentation about the project for Palvelinohjelmointi IIM50300 course.
+
 | Documentation | Courses |
 |:----:|:----:|
 | [Project plan](about-the-project) | IIM50300, IIO11100 & TTZC0800 |
+| [Final documentation](final-documentation) | IIM50300 |
 
 ***
 
