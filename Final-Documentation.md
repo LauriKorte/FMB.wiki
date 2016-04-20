@@ -36,17 +36,19 @@ haku. Myös päivitykset ja poistot hoidetaan sen kautta.
 **Authentication** luokka hoitaa kirjautumisen. Kyseiseltä luokalta voidaan kysyä, onko käyttäjä kirjautunut sisään.
 
 ## 4. Ajan käyttö
+Aikaa harjoitustyön tekoon käytettiin seuraavanlaisesti:
+  * Antti : ~35h 
+  * Lauri : ~32h 
+  * Miro : ~27h
 
-Antti : ~35h 
-Lauri : ~32h 
-Miro : ~27h
+Työtä tehtiin www-palvelinohjelmoinnin, ohjelmistosuunnittelun, tietokantojen tunneilla sekä omalla ajalla.
 
-Työtä tehtiin www-palvelinohjelmoinnin, ohjelmistosuunnittelun, tietokantojen tunneilla sekä oamlla ajalla.
+### 4.1 Itsearvio
+Työn teko onnistui ryhmässä hyvin. Alkuun pääseminen tuotti aluksi ongelmia; emme pitkään tienneet edes harjoitustyön aihetta. Lopulta päätimme tehdä jotain ohjelmaa tekemäämme tietokantaan. Näin syntyi reseptikirja.
 
-Itsearvio
+Reseptikirja onnistui hyvin ajan puitteissa, vaikka se vielä esitysvaiheessa oli hieman kesken. Ohjelma saatiin kuitenkin nopeasti 'valmiiksi'. Joitain lisäominaisuuksia voidaan tulla vielä lisäämään, mutta ohjelma toimii moitteettomasti.
 
 Työ kokonaisuutena 5/5, mutta yksilölliset arviot seuraavat:
-
-Antti : 2
-Lauri : 2
-Miro : 2
+  * Antti : 2
+  * Lauri : 2
+  * Miro : 2
