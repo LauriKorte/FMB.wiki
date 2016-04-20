@@ -36,3 +36,17 @@ haku. Myös päivitykset ja poistot hoidetaan sen kautta.
 **Authentication** luokka hoitaa kirjautumisen. Kyseiseltä luokalta voidaan kysyä, onko käyttäjä kirjautunut sisään.
 
 ## 4. Ajan käyttö
+
+Antti : ~35h 
+Lauri : ~32h 
+Miro : ~27h
+
+Työtä tehtiin www-palvelinohjelmoinnin, ohjelmistosuunnittelun, tietokantojen tunneilla sekä oamlla ajalla.
+
+Itsearvio
+
+Työ kokonaisuutena 5/5, mutta yksilölliset arviot seuraavat:
+
+Antti : 2
+Lauri : 2
+Miro : 2
