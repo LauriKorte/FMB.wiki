@@ -14,3 +14,5 @@ Tämä on loppuraportti liittyen Palvelinohjelmointi IIM50300-kurssin harjoitust
 
 **Harjoitustyö on toteutettu Palvelinohjelmoinnin kurssille keväällä 2016.**
     
+## 2. Tehtävän kuvaus
+Kurssilla oli tarkoituksena 
