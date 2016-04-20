@@ -1,5 +1,7 @@
 Tämä on loppuraportti liittyen Palvelinohjelmointi IIM50300-kurssin harjoitustyöhön.
 ***
+ZIP-paketti löytyy **[täältä](http://student.labranet.jamk.fi/~H8805/php/htyo/FMB-master.zip)**
+***
 
 ## 1. Tietoa harjoitustyöstä
 * **Harjoitustyön nimi**
