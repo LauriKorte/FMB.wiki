@@ -16,3 +16,23 @@ Tämä on loppuraportti liittyen Palvelinohjelmointi IIM50300-kurssin harjoitust
     
 ## 2. Tehtävän kuvaus
 Kurssilla oli tarkoituksena 
+
+## 3.
+
+Sivusto toimii suorittamalla joukon sisäisiä sisällön pyyntökutsuja. Näitä pyyntökutsuja käytetään myös sisällön tarjoamiseen käyttäjälle.
+Nämä toteutetaan SiteMaster luokan get() metodilla. Pyyntökutsun vastaus määritellään addGetMatch() functiolla, mikä ottaa sisään pyyntökutsua vastaavan
+regexin ja pyyntökutsun hoitavan delegaattifunktion. Tämä regex voi sisältää capture grouppeja parametrien määrittämiseksi esim.
+regex "%^/getreviewlist/([0-9]+):([0-9]+)$%" vastaa pyyntöä /getreviewlist/12:14. 
+
+Tätä järjestelmää käytetään URL osoitteen korvaamisessa ja uudelleen ohjauksessa. .htaccess tiedostossa on määritetty mod_rewrite lisäosan käyttö niin,
+että saadaan käyttäjän pyytämä osoite aina ohjattua index.php:lle. Tämä pyydetty URL syötetään SiteMaster luokan get() metodille, joka palauttaa pyydetyn
+sisällön.
+
+Suurin osa sisällöstä mikä sivulla on toimitetaan Content ja Style luokilla. Content luokka on tarkoitettu lähinnä muun Content luokkien kanssa kanssakäymiseen.
+Style luokat sisältävät tulostettavan HTML:n minkä Content näyttää. Näistä on erikoistuneet luokat Site ja SiteStyle, jotka tulostavat HTML sivun tyylimääritykset,
+otsikot sun muut.
+
+DBMaster luokkaa käytetään kaikkeen operaatioihin, mitkä tarvitsevat tietokantayhteyden. Esimerkiksi kaikkien reseptien haku, yksittäisen reseptin täydellinen
+haku. Myös päivitykset ja poistot hoidetaan sen kautta.
+
+Authentication luokka hoitaa kirjautumisen. Kyseiseltä luokalta voidaan kysyä, onko käyttäjä kirjautunut sisään.
