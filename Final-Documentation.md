@@ -14,7 +14,7 @@ Tämä on loppuraportti liittyen Palvelinohjelmointi IIM50300-kurssin harjoitust
 **Harjoitustyö on toteutettu Palvelinohjelmoinnin kurssille keväällä 2016.**
     
 ## 2. Tehtävän kuvaus
-Kurssilla oli tarkoituksena 
+Kurssilla oli tarkoituksena tehdä harjoitustyö PHP-ohjelmointiin liittyen. Päädyimme tekemään reseptikirjan, jonne käyttäjä voi tallentaa omia reseptejä, sekä muokata, poistaa ja arvioida niitä haluamallaan tavalla. Kirjautumaton käyttäjä voi ainoastaan selata reseptejä; kirjauduttuaan käyttäjä voi tehdä mm. edellä mainittuja asioita.
 
 ## 3. Käytännön toteutus
 Sivusto toimii suorittamalla joukon sisäisiä sisällön pyyntökutsuja. Näitä pyyntökutsuja käytetään myös sisällön tarjoamiseen käyttäjälle.
@@ -52,3 +52,6 @@ Työ kokonaisuutena 5/5, mutta yksilölliset arviot seuraavat:
   * Antti : 2
   * Lauri : 2
   * Miro : 2
+
+## 5. Lähdekoodit
+Lähdekoodit ovat tarkasteltavissa Githubin *code* osuudessa kokonaisuudessaan.
