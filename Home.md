@@ -1,4 +1,4 @@
-Welcome to the FMB Wiki!
+Welcome to the **FMB** Wiki!
 
 This project is about making a recipebook, which can be used on a browser and uses separate database.
 ***
